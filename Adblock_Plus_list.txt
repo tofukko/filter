@@ -4443,6 +4443,8 @@ kemono.*,coomer.*##a[href^="//a.adtng.com/get/"]
 ||jiclzori.com^
 ||soonpubplatform.online^
 
+/suurl4.php$third-party
+/suurl5.php$third-party
 ||astronautlividlyreformer.com^
 ||excavatenearbywand.com^
 
