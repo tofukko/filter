@@ -3961,6 +3961,7 @@ dev.ftbucket.info##body > font[size="2"]:first-child
 futabaforest.net##[class^="c11-"]
 
 ! --- futabanet.jp --- !
+futabanet.jp##div[class^="g-ad-"]
 bravo-m.futabanet.jp##.m-ad-rectangle
 futaman.futabanet.jp##.ad-billboard
 gaugau.futabanet.jp##.ad-billboard
