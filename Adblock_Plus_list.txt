@@ -3178,7 +3178,6 @@ xn--1-td6bm19b.com###space3
 ! 5ch
 ||5ch.io/test/read.cgi/_assets/*/ads.js
 ||5ch.io/test/read.cgi/_assets/*/ad-special.js
-||5ch.io/test/read.cgi/_tadaima/
 5ch.io###reader-ad-column
 5ch.io##.board-ad
 5ch.io##div[aria-label="広告"]
