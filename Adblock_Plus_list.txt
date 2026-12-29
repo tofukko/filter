@@ -4441,6 +4441,8 @@ kemono.*,coomer.*##a[href^="//a.adtng.com/get/"]
 ||jiclzori.com^
 ||soonpubplatform.online^
 
+||astronautlividlyreformer.com^
+
 !g --- kissanime --- !
 !si
 ||demand.supply^$script
@@ -4668,7 +4670,6 @@ m4ex.com##.kadomaru.move
 ||wpush.org^
 ||your-notice.com^
 ||zebraicrudista.com^
-mangagun.net##+js(nowoif)
 weloma.*##+js(nowoif)
 weloma.*##+js(aopw, document.ready)
 weloma.*##+js(acs, document.createElement, /l\.parentNode\.insertBefore\(s/)
