@@ -579,6 +579,7 @@ _ads.js.
 ||gyazo.com/direct_ads/
 ||himasoku.com^$subdocument,~third-party
 ||hinative.com/assets/banners/trek/
+||hitorikoubou.com/ad.html?
 ||homemate-research.com/js/ad/
 ||japanese.joins.com/HomeAds/
 ||jma.go.jp/bosai/ad/
