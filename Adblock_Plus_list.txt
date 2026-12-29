@@ -2873,7 +2873,9 @@ tabi-labo.com##.dfp-article
 tabinobi.jp##.main-wrap > .detail-block ~ .thumb-block + .thumb-block
 tagindex.com###ads_top
 tagindex.com###post
-taittsuu.com#?##posts > div.post-wrap > a[href*="_ad_"][target="_blank"]:upward(1)
+taittsuu.com##.post-ad-label
+taittsuu.com##.post-type-is-ad
+taittsuu.com##div[style="margin-bottom: 15px; text-align: center;"]
 taskle.jp##.ad
 taskle.jp##.ad-widget
 tbsradio.jp##.articles-single__article__ad__underarticle
