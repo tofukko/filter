@@ -2,7 +2,7 @@
 ! Title: 豆腐フィルタ
 ! Homepage: http://tofukko.r.ribbon.to/abp.html
 !
-! 最終更新 2026/11/24 11:24
+! 最終更新 2026/12/29 22:54
 !
 
 ! 2026/10/23 2026年11月25日 サ終
@@ -1410,6 +1410,7 @@ cazual.tv##[id^="search-"] + [id^="text-"]
 cgworld.jp##.banner
 cgworld.jp##.banner_special_content
 chanto.jp.net##div[style*="height: 250px"]
+chanto.jp.net##div[style$="min-height: 280px;"]
 chanto.jp.net##div[style="margin:0 auto;width: auto; min-height: 302px;text-align: center;"]
 frequ.jp,miima.jp,trip-partner.jp##.my-1
 chat.shalove.net##.ad
