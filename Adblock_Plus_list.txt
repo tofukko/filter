@@ -2454,6 +2454,7 @@ nikkan-spa.jp##.mainColumnBannerArea
 nijifeti.com##.\33 00250box
 nijifeti.com##.osu2
 nijifeti.com##.topdmm
+nijiurachan.net##aside[aria-label="広告"]
 nishinippon.co.jp##.c-ad-side
 nishispo.nishinippon.co.jp##.pc_article_billboard
 northwood.blog.fc2.com#?#.menuBlockBase:-abp-has(> .menuBlockHead > .menuTitle:-abp-contains(PCパーツショップ))
