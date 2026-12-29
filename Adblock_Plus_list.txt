@@ -3174,38 +3174,14 @@ xn--1-td6bm19b.com###space3
 ! --- 5ch pink --- !
 ||i2ad.jp^$third-party
 ||thench.net^
-||find.5ch.net/js/ads.js?
-||itest.5ch.net/assets/js/ad-manager-5ch.js
-||itest.bbspink.com/assets/js/ad-manager-bbs.js
-5ch.net###longone
-5ch.net###longtwo
-5ch.net###banner
-5ch.net###js-square_ads
-5ch.net###js-rectangle_ads
-5ch.net##.sticky_side_point > .card.my-4:first-child
-5ch.net##.container.container_body.mascot:style(margin-right: 0 !important;)
-! 過去
-||5ch.net/ads/
-kako.5ch.net##.advertisement
-5ch.net###js--banners--thread
-5ch.net##[style="position: fixed;bottom: 0;left: 0;right: 0;margin: auto;height: 106px;margin-right: 215px;"]
-! 新
-5ch.net###topleft
-5ch.net###topright
-5ch.net###bottomleft
-5ch.net###bottomright
-5ch.net##.adbanners
-5ch.net###adoverlay
-jump.5ch.net##[id$="-ads"]
-||vntsm.com^
 
-5ch.net##div[style="background-color:white;width: 728px; height: 90px; z-index: 2; position: fixed; bottom: 0; left: 50%; transform: translate(-50%, 0);"]
-5ch.net##div[style="width: 728px;width: 93%; margin: 0.5em auto 0.75em auto; padding: 0.75em; min-height: 272px; border: 1px solid black; background-color: #ccffcc; border-radius: 0.75em / 0.75em;"]
-
-! 2026/05/20
-||5ch.fun/widgets/Player?userId=
-||5ch.io/test/read.cgi/widget?id=
-
+! 5ch
+||5ch.io/test/read.cgi/_assets/*/ads.js
+||5ch.io/test/read.cgi/_assets/*/ad-special.js
+||5ch.io/test/read.cgi/_tadaima/
+5ch.io###reader-ad-column
+5ch.io##.board-ad
+5ch.io##div[aria-label="広告"]
 
 ! pink
 ||bbspink.com/js/ad.js?
@@ -3231,20 +3207,9 @@ bbspink.com##div[style^="width:728px; height:90px;"]
 pinktower.com##div
 
 !Mobile
-itest.5ch.net###instant_ad
-itest.5ch.net##.ad-native-comment
-itest.5ch.net##.res_ad
-itest.5ch.net##[id^="js-bottom-ad-"]
-itest.5ch.net##[id$="AdsMain"]
-itest.5ch.net##[class^="sproutad_frame"]
-itest.5ch.net##[class^="js-ad_iframe"]
-itest.5ch.net##div[style="margin-top: 100px;"]:style(margin-top: 0 !important;)
-itest.5ch.net##.ad_300x250
 itest.bbspink.com###floatingBottomAdsMain
 itest.bbspink.com##[class^="ad_"]
-
 ||enhance.co.jp^
-||akamaized.net/interstitial/ad/$domain=itest.5ch.net
 
 ! --- akibablog.net --- !
 ||akibablog.net/ad-
