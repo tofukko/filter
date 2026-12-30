@@ -2,7 +2,7 @@
 ! Title: 豆腐フィルタ
 ! Homepage: http://tofukko.r.ribbon.to/abp.html
 !
-! 最終更新 2026/12/29 22:54
+! 最終更新 2026/12/30 17:15
 !
 
 ! 2026/10/23 2026年11月25日 サ終
@@ -5686,13 +5686,15 @@ twitter.com,x.com#?#div[data-testid="trend"]:-abp-has(path[d$="10H8.996V8h7v7z"]
 twitter.com,x.com##div[data-testid="cellInnerDiv"] > div > div[class] > div[class][data-testid="placementTracking"]
 
 ! --- togetter.com --- !
-togetter.com###ad_overlay
-togetter.com##.ad_custom
-togetter.com##.ad_custom_fluid
-togetter.com##.ad_list_top
-togetter.com##.ad_rectangle
-togetter.com##.ad_topics_custom
-togetter.com#?#[class="list_box"]:-abp-has(a[href^="https://www.amazon."])
+togetter.com,posfie.com###ad_overlay
+togetter.com,posfie.com##.ad_custom
+togetter.com,posfie.com##.ad_custom_fluid
+togetter.com,posfie.com##.ad_list_top
+togetter.com,posfie.com##.ad_rectangle
+togetter.com,posfie.com##.ad_topics_custom
+togetter.com,posfie.com##.amazon_sale_box
+togetter.com,posfie.com##.list_box.type_amazon
+togetter.com,posfie.com##div[data-index]:not([class]):has-text(/広告：|↓この本はKindle/)
 ! ログアウト時
 togetter.com##.ad_glia
 ! Twilog
@@ -5700,14 +5702,6 @@ twilog.togetter.com###ad-main-top
 twilog.togetter.com###ad-overlay-box
 twilog.togetter.com###ad-right-top
 twilog.togetter.com###ad-right-bottom
-! https://posfie.com
-posfie.com###ad_overlay
-posfie.com##.ad_custom
-posfie.com##.ad_custom_fluid
-posfie.com##.ad_list_top
-posfie.com##.ad_rectangle
-posfie.com##.ad_topics_custom
-posfie.com#?#[class="list_box"]:-abp-has(a[href^="https://www.amazon."])
 
 ! --- unityroom.com --- !
 unityroom.com##.bl_adunit
