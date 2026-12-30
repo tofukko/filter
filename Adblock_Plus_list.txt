@@ -2847,6 +2847,7 @@ suki-kira.com###comment-top[style="min-height:250px;"]
 sukusuku.com##.ad
 sukusuku.com##.aside_ad_pr
 sundryst.com##.ad-instream
+sundryst.com##.ad-top-area
 supercoloring.com#?#div[id^="block-block-"]:-abp-has(div[id^="adngin-"])
 supersolenoid.jp,supersolenoid.blog.fc2.com##.wboxlink
 supersolenoid.jp,supersolenoid.blog.fc2.com##.krb-amzlt-box
