@@ -5129,7 +5129,6 @@ nijie.info##.m-top15.center > p > ._banner_view
 ! 2025/02/26
 nijie.info###header_bar_wrapper
 nijie.info###side_right_bar
-nijie.info###ti_bar
 nijie.info##.view_top_bar
 nijie.info###main-right2[style="margin:0 0 10px 0;"]
 
